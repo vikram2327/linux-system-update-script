@@ -1,0 +1,39 @@
+# Logs
+*.log
+*.log.*
+/var/log/update-system/
+update-system-*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.bak
+*~
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor settings
+.vscode/
+.idea/
+*.iml
+
+# Build / runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# Environment files (if added in future)
+.env
+.env.*
+
+# Coverage / test artifacts (future-proof)
+coverage/
+*.gcda
+*.gcno
+*.gcov
+
+# Backup directories
+__pycache__/
